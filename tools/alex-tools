@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+cat <<'EOF'
+ALEX LINUX tool categories
+
+network
+web
+osint
+forensics
+reporting
+dev
+
+Detailed Tools Hub data will be added in Phase 2/0.2 workflow work.
+EOF

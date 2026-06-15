@@ -1,0 +1,9 @@
+nmap
+wireshark
+tcpdump
+netcat-openbsd
+dnsutils
+whois
+traceroute
+iproute2
+iputils-ping

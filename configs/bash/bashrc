@@ -1,0 +1,5 @@
+# ALEX LINUX bashrc placeholder
+
+if [ -f "$HOME/.alex-aliases" ]; then
+  . "$HOME/.alex-aliases"
+fi

@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+cheatsheet_dir="${HOME}/Offline-Academy/cheatsheets"
+mkdir -p "$cheatsheet_dir"
+
+echo "Local cheatsheets:"
+find "$cheatsheet_dir" -mindepth 1 -maxdepth 1 -type f -printf '%f\n' 2>/dev/null || true

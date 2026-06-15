@@ -1,0 +1,9 @@
+# Optional later packages. Verify Debian Stable availability before moving any
+# item into an active package list.
+metasploit-framework
+burpsuite
+hashcat
+john
+docker.io
+vscodium
+obsidian

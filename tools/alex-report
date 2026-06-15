@@ -1,0 +1,31 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+reports_dir="${HOME}/Reports"
+template="/usr/share/alex-linux/report-system/templates/basic-report.md"
+command_name="${1:-help}"
+report_name="${2:-}"
+
+case "$command_name" in
+  new)
+    if [ -z "$report_name" ]; then
+      echo "Usage: alex-report new <name>" >&2
+      exit 1
+    fi
+    mkdir -p "$reports_dir"
+    report_path="${reports_dir}/${report_name}.md"
+    if [ -f "$template" ]; then
+      cp "$template" "$report_path"
+    else
+      printf "# %s\n\n## Summary\n\n## Findings\n\n## Evidence\n\n## Recommendations\n" "$report_name" > "$report_path"
+    fi
+    echo "Created report: ${report_path}"
+    ;;
+  list)
+    mkdir -p "$reports_dir"
+    find "$reports_dir" -mindepth 1 -maxdepth 1 -type f -name '*.md' -printf '%f\n' 2>/dev/null || true
+    ;;
+  *)
+    echo "Usage: alex-report new <name> | list"
+    ;;
+esac

@@ -1,0 +1,35 @@
+{
+  "version": "0.1.0-prototype",
+  "categories": [
+    {
+      "id": "network",
+      "name": "Network",
+      "tools": ["nmap", "wireshark", "tcpdump", "netcat-openbsd", "dnsutils", "whois"]
+    },
+    {
+      "id": "web",
+      "name": "Web",
+      "tools": []
+    },
+    {
+      "id": "osint",
+      "name": "OSINT",
+      "tools": []
+    },
+    {
+      "id": "forensics",
+      "name": "Forensics",
+      "tools": []
+    },
+    {
+      "id": "reporting",
+      "name": "Reporting",
+      "tools": []
+    },
+    {
+      "id": "dev",
+      "name": "Development",
+      "tools": ["git", "python3"]
+    }
+  ]
+}

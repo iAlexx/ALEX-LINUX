@@ -1,0 +1,38 @@
+#!/usr/bin/env bash
+set -u
+
+echo "ALEX LINUX health check"
+echo
+
+echo "[internet]"
+if ping -c 1 -W 2 debian.org >/dev/null 2>&1; then
+  echo "Internet connectivity: OK"
+else
+  echo "Internet connectivity: unavailable or blocked"
+fi
+
+echo
+echo "[disk]"
+df -h / 2>/dev/null || echo "Disk check unavailable"
+
+echo
+echo "[memory]"
+free -h 2>/dev/null || echo "Memory check unavailable"
+
+echo
+echo "[commands]"
+for command_name in bash curl wget git python3 ip; do
+  if command -v "$command_name" >/dev/null 2>&1; then
+    echo "$command_name: OK"
+  else
+    echo "$command_name: missing"
+  fi
+done
+
+echo
+echo "[network manager]"
+if command -v systemctl >/dev/null 2>&1; then
+  systemctl is-active NetworkManager 2>/dev/null || echo "NetworkManager status unavailable"
+else
+  echo "systemctl unavailable"
+fi

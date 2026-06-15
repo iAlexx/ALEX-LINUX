@@ -1,0 +1,28 @@
+#!/usr/bin/env bash
+set -u
+
+version_file="/etc/alex-linux-version"
+if [ -f "$version_file" ]; then
+  version="$(cat "$version_file")"
+else
+  version="0.1.0-prototype"
+fi
+
+echo "ALEX LINUX ${version}"
+echo "Kernel: $(uname -r)"
+echo "Desktop: XFCE planned"
+echo
+echo "IP addresses:"
+ip -brief address 2>/dev/null || echo "ip command not available"
+echo
+echo "Disk usage:"
+df -h / 2>/dev/null || echo "df command not available"
+echo
+echo "RAM usage:"
+free -h 2>/dev/null || echo "free command not available"
+echo
+echo "Quick folders:"
+echo "  ~/Labs"
+echo "  ~/Reports"
+echo "  ~/Notes"
+echo "  ~/Scripts"

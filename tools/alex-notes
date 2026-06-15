@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+notes_dir="${HOME}/Notes"
+mkdir -p "$notes_dir"
+
+if [ "${1:-list}" = "path" ]; then
+  echo "$notes_dir"
+else
+  find "$notes_dir" -mindepth 1 -maxdepth 1 -type f -printf '%f\n' 2>/dev/null || true
+fi
