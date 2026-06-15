@@ -10,7 +10,7 @@ ALEX LINUX gives cybersecurity learners and junior practitioners a complete work
 
 - Workflow-first layout for labs, reports, notes, evidence, payloads, screenshots, and scripts.
 - Built-in project areas for a Welcome Center, Tools Hub, Lab Manager, Report System, Offline Academy, and AI prompt library.
-- Custom `alex-*` commands for common system, learning, lab, and reporting tasks.
+- Optional ALEX helper commands for users who want lightweight system checks and guided workflows.
 - Clean XFCE desktop direction using the Obsidian Toxic visual identity.
 - Curated tool growth by phase instead of installing everything at once.
 
@@ -43,7 +43,8 @@ Status: Phase 1 project foundation. This repository structure is prepared for la
 - `build/` - live-build workspace, package lists, and future build hooks.
 - `branding/` - logo, wallpaper, terminal, XFCE, LightDM, GRUB, and Plymouth assets.
 - `configs/` - shell, desktop, terminal, browser, and system configuration files.
-- `tools/` - custom `alex-*` helper commands.
+- `tools/` - minimal optional ALEX helper command placeholders for the core system.
+- `optional-packages/` - future optional add-on packages, including `alex-workflow-tools`.
 - `welcome-center/` - future local HTML welcome experience.
 - `tools-hub/` - tool category data and future browsing interface.
 - `lab-manager/` - lab templates and examples.

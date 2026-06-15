@@ -1,6 +1,6 @@
 # ALEX LINUX Commands
 
-Custom helper commands live here during development.
+Minimal optional helper command placeholders live here during development.
 
 Later phases will install them to:
 
@@ -11,10 +11,9 @@ Later phases will install them to:
 ## Commands
 
 - `alex-info`
-- `alex-update`
 - `alex-health`
-- `alex-tools`
-- `alex-lab`
-- `alex-report`
-- `alex-notes`
-- `alex-cheatsheet`
+- `alex-update`
+
+## Not Core Commands
+
+ALEX LINUX should not force users into a custom CLI workflow. Lab, report, note, cheatsheet, and tool browsing commands are planned for a later optional package named `alex-workflow-tools`.

@@ -1,5 +1,24 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-echo "Phase 2 placeholder: live-build build is not implemented yet."
-exit 1
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+LIVE_BUILD_DIR="$(cd "${SCRIPT_DIR}/.." && pwd)"
+
+if ! command -v lb >/dev/null 2>&1; then
+  echo "Error: live-build is not installed. Install it with: sudo apt install live-build" >&2
+  exit 1
+fi
+
+cd "${LIVE_BUILD_DIR}"
+
+if [ ! -d config ]; then
+  echo "Error: live-build config directory is missing. Run ./auto/config first." >&2
+  exit 1
+fi
+
+echo "Building ALEX LINUX 0.1.0 Prototype ISO..."
+lb build
+
+echo
+echo "Build finished. Expected ISO:"
+echo "  ${LIVE_BUILD_DIR}/alex-linux-0.1.0-prototype-amd64.iso"

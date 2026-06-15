@@ -9,7 +9,7 @@ Goal: build the first bootable Debian XFCE ISO foundation.
 - LightDM, NetworkManager, Firefox ESR, terminal, and Thunar.
 - Basic package lists.
 - Basic ALEX LINUX folder structure.
-- Basic `alex-info` and `alex-update` commands.
+- Minimal optional helper command placeholders: `alex-info`, `alex-health`, and `alex-update`.
 - Project documentation and build guide.
 - First live-build configuration in Phase 2.
 
@@ -19,11 +19,11 @@ Goal: add the workflow layer.
 
 - Local HTML Welcome Center.
 - Tools Hub data structure.
-- `alex-tools`, `alex-lab`, and `alex-report`.
 - Lab folder templates.
 - Report templates.
 - Basic Offline Academy.
 - Basic AI prompt library.
+- Plan optional `alex-workflow-tools` package for users who want CLI-guided lab, report, note, cheatsheet, and tool browsing helpers.
 
 ## 0.3 Cyber Pack
 
@@ -36,6 +36,7 @@ Goal: add curated cybersecurity tools.
 - Password lab tools.
 - Reporting and development tools.
 - Documentation for tools not safely available from Debian Stable.
+- Optional workflow command packaging can include `alex-tools`, `alex-lab`, `alex-report`, `alex-notes`, and `alex-cheatsheet` after the core system is stable.
 
 ## 0.4 Design
 
